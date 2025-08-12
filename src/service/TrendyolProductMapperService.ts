@@ -56,8 +56,7 @@ export class TrendyolProductMapperService implements ITrendyolProductMapper {
       const mappedAttributes = await this.mapAttributes(source.attributes, attributeMappings);
       
       // Map variants (Trendyol products are typically variants of our products)
-      const mappedVariant = this.mapToVariant(source);
-
+     
       return {
         success: true,
         data: mappedProduct as ProductModel,
